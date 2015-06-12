@@ -13,7 +13,8 @@ Local calendar
 
 ### Application 5 (FLickr API, Weather API, Google Notes API???)
 Good morning application with a picture weather and todo list
- 
+Maybe the NYT newswire API to pair with weather API?
+http://developer.nytimes.com/docs/times_newswire_api/ 
 
 1 means this is the app we to do the most. 5 the least
 #Jorge's App Rankings
@@ -22,3 +23,6 @@ App 2 - 2
 App 3 - 3
 App 4 - 4
 App 5 - 1
+
+Phil: I second your rankings. I think App 5 is the best choice. 
+
